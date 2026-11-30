@@ -91,13 +91,6 @@
         <script src="https://slt-xi.vercel.app/slt-form.js" data-form-id="6e416375-3658-4b6c-a65c-846c0cc23bd1" async></script>
       </div>
 
-      <!-- SLT Pixel Tracker -->
-      <script
-        src="https://slt-xi.vercel.app/slt-tracker.js"
-        data-site-id="f66af3ac-50a4-443e-98b3-ddb87d7709e1"
-        data-host="https://slt-xi.vercel.app"
-        async>
-      </script>
     </section>
   </v-main>
 </template>
