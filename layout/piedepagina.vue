@@ -11,13 +11,7 @@
         </v-col>
       </v-row>
       
-    <!-- SLT Pixel Tracker -->
-<script
-  src="https://slt-xi.vercel.app/slt-tracker.js"
-  data-site-id="f66af3ac-50a4-443e-98b3-ddb87d7709e1"
-  data-host="https://slt-xi.vercel.app"
-  async>
-</script>
+
     </v-container>
 </footer>
 </template>
