@@ -111,6 +111,9 @@
           Nuestro sitio web puede utilizar cookies, web beacons u otras tecnologías
           para mejorar la experiencia del usuario. El uso de estas tecnologías puede
           recopilar datos como dirección IP, tipo de navegador o comportamiento de navegación.
+          Además, mostramos un espacio publicitario de terceros (AADS) al final del sitio;
+          ese proveedor puede procesar datos técnicos, como dirección IP, navegador,
+          dispositivo e interacción con el anuncio, para mostrar y medir la publicidad.
         </p>
 
         <h2 class="text-h6 font-weight-bold mt-8 mb-3">7. Cambios al Aviso de Privacidad</h2>

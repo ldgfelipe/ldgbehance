@@ -3,7 +3,7 @@ const routes=[
     {path:"/portafolio",component:httpVueLoader('./pages/portafolio.vue?v=8')},
     {path:"/cv",component:httpVueLoader('./pages/cv.vue?v=1')},
     {path:"/quiensoy",redirect:"/cv"},
-    {path:"/avisodeprivacidad",component:httpVueLoader('./pages/avisodeprivacidad.vue')},
+    {path:"/avisodeprivacidad",component:httpVueLoader('./pages/avisodeprivacidad.vue?v=2')},
 ]
 const router=new VueRouter({
     routes:routes
