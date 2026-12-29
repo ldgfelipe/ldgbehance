@@ -1,7 +1,7 @@
 const routes=[
-    {path:"/",component:httpVueLoader('./pages/index.vue?v=9')},
-    {path:"/portafolio",component:httpVueLoader('./pages/portafolio.vue?v=8')},
-    {path:"/cv",component:httpVueLoader('./pages/cv.vue?v=1')},
+    {path:"/",component:httpVueLoader('./pages/index.vue?v=10')},
+    {path:"/portafolio",component:httpVueLoader('./pages/portafolio.vue?v=9')},
+    {path:"/cv",component:httpVueLoader('./pages/cv.vue?v=2')},
     {path:"/quiensoy",redirect:"/cv"},
     {path:"/avisodeprivacidad",component:httpVueLoader('./pages/avisodeprivacidad.vue?v=2')},
 ]

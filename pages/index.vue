@@ -53,7 +53,7 @@
 
             <v-row class="cv-metrics mt-10">
               <v-col cols="4" class="cv-metric">
-                <div class="cv-metric-value">6+</div>
+                <div class="cv-metric-value">15</div>
                 <div class="cv-metric-label">Años de<br />experiencia</div>
               </v-col>
               <v-col cols="4" class="cv-metric">
@@ -61,8 +61,8 @@
                 <div class="cv-metric-label">Proyectos<br />entregados</div>
               </v-col>
               <v-col cols="4" class="cv-metric">
-                <div class="cv-metric-value">2022</div>
-                <div class="cv-metric-label">Cliente SAECSA<br />desde</div>
+                <div class="cv-metric-value">Puebla</div>
+                <div class="cv-metric-label">Base y zona<br />de servicio</div>
               </v-col>
             </v-row>
           </v-col>
@@ -146,7 +146,7 @@
             <h2 class="cv-section-title">Trabajo real, en producción</h2>
             <div class="cv-section-line"></div>
             <p class="cv-section-desc">
-              Una muestra de proyectos con clientes reales. El portafolio
+              Una muestra de proyectos y experiencia real. El portafolio
               completo, con sitios web, apps, vídeos, diseño y 3D, está en la
               sección de Portafolio.
             </p>
@@ -162,7 +162,7 @@
                   <h3>{{ c.titulo }}</h3>
                   <p><strong>Problema:</strong> {{ c.problema }}</p>
                   <p><strong>Solución:</strong> {{ c.solucion }}</p>
-                  <v-btn v-if="c.enlace" small outlined color="accent" :href="c.enlace" target="_blank" class="cv-work-btn" @click="track('click_portafolio', 'caso')">
+                  <v-btn v-if="c.enlace" small outlined color="accent" :href="c.enlace" target="_blank" rel="noopener" class="cv-work-btn" @click="track('click_portafolio', 'caso')">
                     Visitar sitio <v-icon right x-small>mdi-open-in-new</v-icon>
                   </v-btn>
                 </div>
@@ -197,8 +197,8 @@
 
         <v-row class="mt-10">
           <v-col cols="12">
-            <div class="cv-section-label">Clientes</div>
-            <v-row align="center">
+            <div class="cv-section-label">Proyectos y marcas</div>
+            <v-row align="center" justify="center">
               <v-col cols="6" md="2" v-for="(logo, i) in clientes" :key="i" class="text-center">
                 <v-img :src="logo.img" height="60" contain class="cv-logo-img" :alt="logo.nombre"></v-img>
               </v-col>
@@ -448,11 +448,11 @@ module.exports = {
       ],
       casos: [
         {
-          titulo: 'SAECSA Energía Solar',
-          periodo: 'Mar 2022 – Actual',
+          titulo: 'SAECSA Energía Solar — experiencia laboral',
+          periodo: 'Experiencia laboral · Mar 2022 – Actual',
           problema: 'Una empresa de energía solar con productos técnicos que su web no explicaba ni ayudaba a cotizar.',
-          solucion: 'Diseño gráfico y desarrollo web, gestión de identidad visual, edición fotográfica y mantenimiento de los sitios de luminarias y calentadores solares.',
-          enlace: 'https://luminarias.saecsa.com'
+          solucion: 'Como parte de mi experiencia laboral: diseño gráfico y desarrollo web, gestión de identidad visual, edición fotográfica y mantenimiento de los sitios de luminarias y calentadores solares.',
+          enlace: ''
         },
         {
           titulo: 'Pavific / We Love Paving',
@@ -476,7 +476,6 @@ module.exports = {
         { titulo: 'Lanzamiento y medición', desc: 'Publicamos, medimos con Analytics y te acompaño con soporte después del lanzamiento.' },
       ],
       clientes: [
-        { nombre: 'SAECSA', img: './img/clientes/saecsa.png' },
         { nombre: 'GPS Constructo', img: './img/clientes/gpsconstructo.png' },
         { nombre: 'profetit', img: './img/clientes/logo-profetit.png' },
         { nombre: 'MediWork', img: './img/clientes/mediwork.png' },

@@ -38,7 +38,7 @@
             </h1>
             <p class="cv-hero-sub">
               Construyo productos digitales que comunican, venden y generan
-              confianza. Más de 6 años creando soluciones de marca, desarrollo
+              confianza. 15 años creando soluciones de marca, desarrollo
               web y sistemas a medida para empresas en Latinoamérica.
             </p>
             <div class="cv-hero-actions">
@@ -55,7 +55,7 @@
 
             <v-row class="cv-metrics mt-10">
               <v-col cols="4" class="cv-metric">
-                <div class="cv-metric-value"><counter :value="6" suffix="+"></counter></div>
+                <div class="cv-metric-value"><counter :value="15"></counter></div>
                 <div class="cv-metric-label">Años de<br />experiencia</div>
               </v-col>
               <v-col cols="4" class="cv-metric">
@@ -89,7 +89,7 @@
           </v-col>
           <v-col cols="12" md="7">
             <p class="cv-about-text">
-              Soy diseñador gráfico y desarrollador web con más de <strong>6 años de experiencia</strong>
+              Soy diseñador gráfico y desarrollador web con <strong>15 años de experiencia</strong>
               creando soluciones digitales que <strong>comunican, venden y generan confianza</strong>.
             </p>
             <p class="cv-about-text">

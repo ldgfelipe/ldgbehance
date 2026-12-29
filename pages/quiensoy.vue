@@ -118,7 +118,7 @@
             <h2>ACERCA DE MÍ</h2>
           </div>
           <p style="text-align: justify" class="pa-4">
-            Soy diseñador gráfico y desarrollador web con más de 6 años de experiencia creando soluciones digitales que
+            Soy diseñador gráfico y desarrollador web con 15 años de experiencia creando soluciones digitales que
             <strong>comunican, venden y generan confianza</strong>.
             <br /><br />
             Combino diseño visual con lógica de programación para construir marcas coherentes y sitios web que no solo

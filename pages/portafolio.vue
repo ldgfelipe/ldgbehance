@@ -96,9 +96,10 @@
                       <div class="cv-work-body">
                         <h4>{{ site.sitio }}</h4>
                         <div class="cv-work-leng" v-html="site.leng"></div>
-                        <v-btn small outlined color="accent" :href="site.enlace" target="_blank" class="cv-work-btn">
+                        <v-btn v-if="site.enlace" small outlined color="accent" :href="site.enlace" target="_blank" rel="noopener" class="cv-work-btn">
                           Visitar sitio <v-icon right x-small>mdi-open-in-new</v-icon>
                         </v-btn>
+                        <span v-else class="cv-work-unavailable">Sitio no disponible actualmente</span>
                       </div>
                     </div>
                   </v-col>
@@ -282,15 +283,15 @@ module.exports = {
       ],
       sitiosar: [
         { sitio: "Planeta preescolar", enlace: "https://planetapreescolar.com", img: "Planeta preescolar.png", leng: "VUEJS", active: true },
-        { sitio: "ASLife Seguros", enlace: "https://aslife.web.app/", img: "aslife.png", leng: "VUEJS", active: true },
+        { sitio: "ASLife Seguros", enlace: "", img: "aslife.png", leng: "VUEJS", active: true },
         { sitio: "Vanderbilt", enlace: "https://vanderbilt.edu.mx", img: "Vanderbilt.png", leng: "wordpress", active: true },
         { sitio: "Sistema Administración Kumon", enlace: "https://kumonsistem.web.app/", img: "Sistema Arministración Kumon.png", leng: "vuejs firebase -en desarrollo-", active: true },
         { sitio: "profetit", enlace: "https://profetit.org", img: "profetit.png", leng: "php laravel", active: true },
-        { sitio: "Distribuidora Santa Fe", enlace: "https://santafedistribuidora.com", img: "Distribuidora Santa Fe.png", leng: "wordpress", active: true },
+        { sitio: "Distribuidora Santa Fe", enlace: "", img: "Distribuidora Santa Fe.png", leng: "wordpress", active: true },
         { sitio: "easythinx", enlace: "https://easythinx.com", img: "easythinx.png", leng: "Laravel y Vuejs", active: true },
-        { sitio: "comunidad MediWork", enlace: "https://comunidadmediwork.com.mx", img: "comunidad mediwork.png", leng: "WordPress + directorio médico e IA", active: true },
-        { sitio: "Luminarias Solares", enlace: "https://luminarias.saecsa.com", img: "luminarias-solares.png", leng: "WordPress - e-commerce solar", active: true },
-        { sitio: "Calentadores Solares", enlace: "https://saecsa.com/venta-de-calentadores-solares", img: "calentadores-solares.png", leng: "HTML, PHP, JS + MercadoPago", active: true },
+        { sitio: "comunidad MediWork", enlace: "", img: "comunidad mediwork.png", leng: "WordPress + directorio médico e IA", active: true },
+        { sitio: "Luminarias Solares (experiencia laboral)", enlace: "", img: "luminarias-solares.png", leng: "WordPress - e-commerce solar", active: true },
+        { sitio: "Calentadores Solares (experiencia laboral)", enlace: "https://saecsa.com/venta-de-calentadores-solares", img: "calentadores-solares.png", leng: "HTML, PHP, JS + MercadoPago", active: true },
       ],
     };
   },
@@ -448,4 +449,5 @@ a { text-decoration: none; color: inherit; }
   .cv-section { padding: 64px 0; }
   .cv-hero-photo { max-width: 220px; }
 }
+.cv-work-unavailable { display: inline-block; color: #77777f; font-size: .82rem; margin-top: 8px; }
 </style>

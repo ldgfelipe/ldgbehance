@@ -34,7 +34,7 @@
             </div>
             <h1 class="cv-hero-title">Hablemos de tu próximo proyecto</h1>
             <p class="cv-hero-sub">
-              Agenda una reunión y diseñemos juntos la solución digital perfecta para tu idea o empresa. Más de 6 años creando soluciones de marca, desarrollo web y sistemas a medida para empresas en Latinoamérica.
+              Agenda una reunión y diseñemos juntos la solución digital perfecta para tu idea o empresa. 15 años creando soluciones de marca, desarrollo web y sistemas a medida para empresas en Latinoamérica.
             </p>
             <div class="cv-hero-actions">
               <v-btn large elevation="0" dark color="accent" href="https://wa.me/2227328662?text=Quisiera hablar sobre un proyecto" target="_blank" class="cv-btn-accent">
