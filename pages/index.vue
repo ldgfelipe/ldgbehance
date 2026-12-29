@@ -242,13 +242,13 @@
               <v-icon small class="accent--text">mdi-email</v-icon>
               <a href="mailto:ldgfelipecarrera@gmail.com" class="cv-link">ldgfelipecarrera@gmail.com</a><br />
               <v-icon small class="accent--text">mdi-whatsapp</v-icon>
-              <a href="https://wa.me/2227328662" target="_blank" class="cv-link" @click="track('click_whatsapp', 'contacto')">+52 222 732 8662</a><br />
+              <a href="https://wa.me/2227328662" target="_blank" rel="noopener" class="cv-link" data-origen="contacto">+52 222 732 8662</a><br />
               <v-icon small class="accent--text">mdi-map-marker</v-icon> Puebla, México
             </p>
             <p class="cv-section-desc">
               ¿Prefieres ver mi CV completo?
               <a href="#/cv" class="cv-link" @click="navegar('cv')">Ver CV</a>
-              · <a href="download/CVLDGFCR2026.pdf" target="_blank" class="cv-link" @click="track('descarga_cv', 'contacto')">Descargar CV en PDF</a>
+              · <a href="download/CVLDGFCR2026.pdf" target="_blank" rel="noopener" class="cv-link" data-origen="contacto">Descargar CV en PDF</a>
             </p>
           </v-col>
           <v-col cols="12" md="7">
@@ -256,7 +256,7 @@
             <p class="cv-form-note">
               Al enviar, tu mensaje queda registrado y te contacto por WhatsApp o correo.
               También puedes escribirme directo por
-              <a href="https://wa.me/2227328662?text=Quisiera%20hablar%20sobre%20un%20proyecto" target="_blank" class="cv-link" @click="track('click_whatsapp', 'formulario')">WhatsApp</a>.
+              <a href="https://wa.me/2227328662?text=Quisiera%20hablar%20sobre%20un%20proyecto" target="_blank" rel="noopener" class="cv-link" data-origen="formulario">WhatsApp</a>.
             </p>
           </v-col>
         </v-row>
@@ -285,7 +285,7 @@
         dark
         href="https://wa.me/2227328662?text=Hola%20vi%20tu%20p%C3%A1gina%20y%20quisiera%20que%20me%20ayudaras%20en%20mi%20proyecto%20o%20idea"
         target="_blank"
-        @click="track('click_whatsapp', 'flotante')"
+        data-origen="flotante"
       >
         <v-icon>mdi-whatsapp</v-icon>
       </v-btn>

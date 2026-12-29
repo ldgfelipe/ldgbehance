@@ -1,5 +1,72 @@
+
+// Medición de contactos para GA4. Un solo listener global evita duplicados
+// entre rutas Vue y cubre botones/enlaces actuales y futuros.
+(function () {
+  function cleanText(value) {
+    return (value || '').replace(/\s+/g, ' ').trim().slice(0, 100);
+  }
+
+  function sendEvent(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params || {});
+      }
+    } catch (e) {}
+  }
+
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    if (!target || typeof target.closest !== 'function') return;
+
+    var link = target.closest('a[href]');
+    var button = target.closest('button, .v-btn');
+    var element = link || button;
+    if (!element) return;
+
+    var href = link ? (link.getAttribute('href') || '') : '';
+    var text = cleanText(element.innerText || element.textContent || element.getAttribute('aria-label'));
+    var section = element.closest('[id]');
+    var params = {
+      origen: element.getAttribute('data-origen') || (section ? section.id : 'sin_seccion'),
+      link_text: text,
+      page_path: window.location.pathname + window.location.hash
+    };
+
+    if (/^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)\//i.test(href)) {
+      params.method = 'whatsapp';
+      params.link_domain = 'wa.me';
+      sendEvent('click_whatsapp', params);
+      return;
+    }
+
+    if (/^mailto:/i.test(href)) {
+      params.method = 'email';
+      sendEvent('click_email', params);
+      return;
+    }
+
+    if (/^tel:/i.test(href)) {
+      params.method = 'phone';
+      sendEvent('click_phone', params);
+      return;
+    }
+
+    if (/CVLDGFCR2026\.pdf($|\?)/i.test(href)) {
+      params.method = 'download';
+      params.file_name = 'CVLDGFCR2026.pdf';
+      sendEvent('descarga_cv', params);
+      return;
+    }
+
+    if (/agenda una llamada/i.test(text)) {
+      params.method = 'agenda';
+      sendEvent('click_agenda', params);
+    }
+  }, true);
+})();
+
 const routes=[
-    {path:"/",component:httpVueLoader('./pages/index.vue?v=10')},
+    {path:"/",component:httpVueLoader('./pages/index.vue?v=11')},
     {path:"/portafolio",component:httpVueLoader('./pages/portafolio.vue?v=9')},
     {path:"/cv",component:httpVueLoader('./pages/cv.vue?v=2')},
     {path:"/quiensoy",redirect:"/cv"},
