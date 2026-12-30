@@ -69,9 +69,9 @@
 
           <v-col cols="12" md="5" class="cv-hero-photo-col">
             <div class="cv-hero-photo">
-              <v-img src="./img/ldgfelipefoto.png" class="cv-photo-img" alt="Felipe Carrera, diseñador y desarrollador web"></v-img>
+              <v-img src="./img/secciones/hero-diseno-web.svg" class="cv-photo-img" alt="Diseño y desarrollo web que convierte visitas en contactos"></v-img>
             </div>
-            <p class="cv-hero-caption">Felipe de Jesús Carrera Rendón<br />Diseñador gráfico y desarrollador web</p>
+            <p class="cv-hero-caption">Diseño, desarrollo y medición<br />para negocios que quieren clientes</p>
           </v-col>
         </v-row>
       </v-container>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Diseño y desarrollo web que convierte visitas en contactos</title>
+  <desc id="desc">Ventana de navegador y teléfono con botones de contacto, SEO y medición.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181b"/><stop offset="1" stop-color="#080809"/></linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a00"/><stop offset="1" stop-color="#ff4d00"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="760" cy="130" r="190" fill="#ff6b00" opacity=".16"/><circle cx="90" cy="980" r="230" fill="#ff6b00" opacity=".10"/>
+  <g stroke="#ffffff" stroke-opacity=".07"><path d="M0 220H900M0 440H900M0 660H900M0 880H900M180 0V1100M360 0V1100M540 0V1100M720 0V1100"/></g>
+  <text x="72" y="118" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#fff">LDG<tspan fill="#ff6b00">.</tspan></text>
+  <text x="74" y="160" font-family="Arial, sans-serif" font-size="24" letter-spacing="5" fill="#b9b9c0">DISEÑO + DESARROLLO</text>
+  <g filter="url(#shadow)">
+    <rect x="72" y="225" width="610" height="560" rx="28" fill="#f7f7f4"/>
+    <rect x="72" y="225" width="610" height="72" rx="28" fill="#202126"/><rect x="72" y="270" width="610" height="27" fill="#202126"/>
+    <circle cx="116" cy="261" r="10" fill="#ff5f57"/><circle cx="150" cy="261" r="10" fill="#febc2e"/><circle cx="184" cy="261" r="10" fill="#28c840"/>
+    <rect x="230" y="243" width="360" height="36" rx="18" fill="#34353c"/><text x="252" y="268" font-family="Arial, sans-serif" font-size="20" fill="#d8d8dc">tu-negocio.mx</text>
+    <text x="118" y="390" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#111114">Tu web</text>
+    <text x="118" y="455" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#111114">vendiendo</text>
+    <text x="118" y="520" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#ff6b00">todos los días.</text>
+    <rect x="118" y="560" width="390" height="18" rx="9" fill="#d9d9d4"/><rect x="118" y="596" width="300" height="18" rx="9" fill="#e4e4df"/>
+    <rect x="118" y="650" width="230" height="62" rx="12" fill="url(#orange)"/><text x="147" y="690" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">Cotizar ahora</text>
+    <rect x="500" y="620" width="126" height="92" rx="18" fill="#111114"/><path d="M535 675l28-30 24 22 34-42" fill="none" stroke="#ff6b00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="621" cy="625" r="9" fill="#fff"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="585" y="500" width="245" height="455" rx="42" fill="#111114" stroke="#3a3b42" stroke-width="4"/>
+    <rect x="607" y="545" width="201" height="350" rx="24" fill="#f4f4f1"/>
+    <circle cx="707" cy="522" r="7" fill="#4a4b53"/>
+    <text x="633" y="610" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#111114">Nuevo</text>
+    <text x="633" y="648" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#ff6b00">contacto</text>
+    <rect x="633" y="682" width="150" height="72" rx="18" fill="#dcf8e8"/><text x="652" y="714" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#128c4a">WhatsApp</text><text x="652" y="740" font-family="Arial, sans-serif" font-size="17" fill="#3d4a42">Quiero cotizar</text>
+    <rect x="633" y="782" width="150" height="52" rx="14" fill="#111114"/><text x="660" y="816" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">Responder</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="700">
+    <rect x="72" y="835" width="150" height="52" rx="26" fill="#fff"/><text x="105" y="869" fill="#111114">SEO</text>
+    <rect x="242" y="835" width="190" height="52" rx="26" fill="#fff"/><text x="272" y="869" fill="#111114">Analytics</text>
+    <rect x="72" y="910" width="230" height="52" rx="26" fill="#ff6b00"/><text x="105" y="944" fill="#fff">15 años creando</text>
+  </g>
+  <rect x="0" y="1088" width="900" height="12" fill="#ff6b00"/>
+</svg>

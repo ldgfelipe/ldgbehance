@@ -54,7 +54,7 @@
 
           <v-col cols="12" md="5" class="cv-hero-photo-col">
             <div class="cv-hero-photo">
-              <v-img src="./img/ldgfelipefoto.png" class="cv-photo-img" alt="Felipe Carrera"></v-img>
+              <v-img src="./img/secciones/hero-portafolio.svg" class="cv-photo-img" alt="Portafolio de proyectos web, sistemas e IA"></v-img>
             </div>
           </v-col>
         </v-row>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Contacto para iniciar un proyecto digital</title><desc id="desc">Conversación, calendario y cohete representando el inicio de un proyecto.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181b"/><stop offset="1" stop-color="#080809"/></linearGradient><filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity=".45"/></filter></defs>
+  <rect width="900" height="1100" fill="url(#bg)"/><circle cx="770" cy="150" r="200" fill="#25d366" opacity=".14"/><circle cx="90" cy="980" r="220" fill="#ff6b00" opacity=".12"/>
+  <text x="72" y="118" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#fff">LDG<tspan fill="#ff6b00">.</tspan></text>
+  <text x="74" y="160" font-family="Arial, sans-serif" font-size="24" letter-spacing="5" fill="#b9b9c0">CONTACTO</text>
+  <g filter="url(#s)">
+    <rect x="92" y="235" width="650" height="560" rx="36" fill="#f7f7f4"/>
+    <circle cx="175" cy="330" r="42" fill="#ff6b00"/><text x="153" y="346" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#fff">F</text>
+    <text x="242" y="322" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#111114">Felipe Carrera</text><text x="242" y="358" font-family="Arial, sans-serif" font-size="22" fill="#128c4a">● Disponible para proyectos</text>
+    <rect x="145" y="425" width="430" height="92" rx="24" fill="#dcf8e8"/><text x="180" y="466" font-family="Arial, sans-serif" font-size="27" fill="#173b28">Hola, quiero una página</text><text x="180" y="500" font-family="Arial, sans-serif" font-size="27" fill="#173b28">web para mi negocio.</text>
+    <rect x="260" y="555" width="430" height="92" rx="24" fill="#111114"/><text x="295" y="596" font-family="Arial, sans-serif" font-size="27" fill="#fff">Perfecto. Cuéntame qué</text><text x="295" y="630" font-family="Arial, sans-serif" font-size="27" fill="#fff">vendes y lo planeamos.</text>
+    <rect x="145" y="690" width="500" height="58" rx="29" fill="#e7e7e2"/><text x="180" y="728" font-family="Arial, sans-serif" font-size="23" fill="#77777f">Escribe tu mensaje…</text><circle cx="680" cy="719" r="34" fill="#25d366"/><path d="M665 719h34M686 704l15 15-15 15" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#s)"><rect x="520" y="760" width="300" height="190" rx="28" fill="#ff6b00"/><text x="562" y="835" font-family="Arial Black, Arial, sans-serif" font-size="42" font-weight="900" fill="#fff">30 min</text><text x="564" y="882" font-family="Arial, sans-serif" font-size="25" fill="#fff">diagnóstico sin costo</text></g>
+  <rect x="0" y="1088" width="900" height="12" fill="#ff6b00"/>
+</svg>

@@ -107,7 +107,7 @@
         <v-col cols="12" md="1"></v-col>
         <v-col cols="12" md="5">
           <transition name="slide-fade">
-            <v-img v-if="show" src="./img/ldgfelipefoto.png" style="max-width: 550px; width: 100%"
+            <v-img v-if="show" src="./img/secciones/hero-diseno-web.svg" style="max-width: 550px; width: 100%"
               class="img-responsive" />
           </transition>
         </v-col>
