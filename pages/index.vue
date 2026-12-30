@@ -115,6 +115,9 @@
               Tres servicios, con alcance claro. El precio y el tiempo se cotizan
               después de la llamada de diagnóstico, según tu proyecto.
             </p>
+            <p class="cv-section-desc">
+              <a href="./diseno-web-puebla/" class="cv-link">Ver precios de diseño web en Puebla →</a>
+            </p>
           </v-col>
           <v-col cols="12" md="7">
             <v-row>
